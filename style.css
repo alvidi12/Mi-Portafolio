@@ -1,0 +1,309 @@
+.accordion-content {
+  overflow: hidden;
+  max-height: 0;
+  opacity: 0;
+  transition: max-height 0.6s ease, opacity 0.4s ease;
+}
+details[open] .accordion-content {
+  max-height: 1000px;
+  opacity: 1;
+}
+
+/*  MODO IMPRESIÓN / PDF ESTILO  */
+
+body.modo-impresion {
+  background: #fff !important;
+  color: #000 !important;
+  font-family: "Helvetica", Arial, sans-serif !important;
+  font-size: 11.5pt !important;
+  line-height: 1.5 !important;
+}
+
+/* Eliminar cualquier fondo o sombra residual */
+body.modo-impresion * {
+  box-shadow: none !important;
+  text-shadow: none !important;
+  background: none !important;
+  background-color: transparent !important;
+}
+
+/* Contenedor general */
+body.modo-impresion .container {
+  max-width: 90% !important;
+  margin: 0 auto !important;
+  padding: 0 !important;
+}
+
+/* Encabezado profesional */
+body.modo-impresion #encabezadoPDF {
+  display: flex !important;
+  align-items: center !important;
+  justify-content: space-between !important;
+  border-bottom: 2px solid #000 !important;
+  padding-bottom: 8px !important;
+  margin-bottom: 20px !important;
+}
+
+body.modo-impresion #encabezadoPDF div {
+  flex: 1;
+  text-align: left !important;
+}
+
+body.modo-impresion #encabezadoPDF img {
+  width: 95px !important;
+  height: 95px !important;
+  border-radius: 50% !important;
+  border: 1px solid #000 !important;
+  object-fit: cover !important;
+  margin-left: 15px !important;
+}
+
+/* Ocultar el encabezado “Mi repositorio” de la web */
+body.modo-impresion h2.font-bold.text-lg,
+body.modo-impresion a[href*="github.com/alvidi-git"] {
+  display: none !important;
+}
+
+/* Ocultar avatar original */
+body.modo-impresion #perfil img[alt="Avatar"] {
+  display: none !important;
+}
+
+/* Ocultar botones, footer y modales */
+body.modo-impresion button,
+body.modo-impresion footer,
+body.modo-impresion #modalPDF,
+body.modo-impresion #btnGenerarPDF,
+body.modo-impresion #btnDescargar,
+body.modo-impresion #btnImprimir,
+body.modo-impresion #btnCerrarModal,
+body.modo-impresion .btn,
+body.modo-impresion [role="button"],
+body.modo-impresion a.bg-purple-600,
+body.modo-impresion a.bg-blue-600 {
+  display: none !important;
+}
+
+/* Secciones */
+body.modo-impresion section {
+  width: 100% !important;
+  margin: 0 auto 20px auto !important;
+  text-align: justify !important;
+  page-break-inside: avoid;
+}
+
+/* Títulos tipo CV */
+body.modo-impresion h1,
+body.modo-impresion h2,
+body.modo-impresion h3 {
+  color: #000 !important;
+  text-align: left !important;
+  margin: 16px 0 8px 0 !important;
+  font-weight: bold !important;
+  border-bottom: 1px solid #aaa !important;
+  padding-bottom: 4px !important;
+}
+
+/* Texto general */
+body.modo-impresion p,
+body.modo-impresion strong,
+body.modo-impresion div,
+body.modo-impresion li {
+  text-align: justify !important;
+  color: #000 !important;
+  margin-bottom: 6px !important;
+  font-size: 11pt !important;
+}
+
+/* Tarjetas convertidas a bloques planos */
+body.modo-impresion details,
+body.modo-impresion .proyecto,
+body.modo-impresion form {
+  border: none !important;
+  background: transparent !important;
+  padding: 0 !important;
+  margin: 0 0 12px 0 !important;
+  width: 100% !important;
+}
+
+/* Quitar iconos de flechas */
+body.modo-impresion details summary svg {
+  display: none !important;
+}
+
+/* Jerarquía y separación */
+body.modo-impresion #tecnologias-herramientas,
+body.modo-impresion #proyectos,
+body.modo-impresion #contacto {
+  margin-top: 20px !important;
+  padding-top: 10px !important;
+  border-top: none !important;
+}
+
+/* Eliminar cualquier fondo de color Tailwind */
+body.modo-impresion [class*="bg-slate"],
+body.modo-impresion [class*="bg-neutral"],
+body.modo-impresion [class*="bg-gray"],
+body.modo-impresion [class*="bg-gradient"] {
+  background: none !important;
+  background-color: transparent !important;
+  border: none !important;
+}
+
+/* Ajustar proyectos uno debajo de otro */
+body.modo-impresion #proyectos .grid {
+  display: block !important;
+}
+body.modo-impresion #proyectos .grid > * {
+  margin-bottom: 1rem !important;
+}
+
+/*  Márgenes del documento  */
+@page {
+  size: A4;
+  margin: 1.7cm 2cm 1.7cm 2cm;
+}
+
+/*  Mostrar solo el avatar del encabezado en modo impresión  */
+body.modo-impresion img:not(#encabezadoPDF img),
+body.modo-impresion svg,
+body.modo-impresion picture,
+body.modo-impresion video,
+body.modo-impresion canvas {
+  display: none !important;
+  visibility: hidden !important;
+  height: 0 !important;
+  width: 0 !important;
+  overflow: hidden !important;
+}
+
+/* Mantener visible el avatar del encabezado */
+body.modo-impresion #encabezadoPDF img {
+  display: block !important;
+  visibility: visible !important;
+  width: 95px !important;
+  height: 95px !important;
+  border-radius: 50% !important;
+  border: 1px solid #000 !important;
+  object-fit: cover !important;
+}
+
+/*  Saltos de página inteligentes  */
+body.modo-impresion h2 {
+  page-break-before: auto !important;
+}
+
+/* Tecnologías: nueva hoja */
+body.modo-impresion #tecnologias-herramientas h2 {
+  page-break-before: always !important;
+  margin-top: 0 !important;
+  padding-top: 0 !important;
+}
+
+/* Proyectos: solo salta si es necesario */
+body.modo-impresion #proyectos h2 {
+  page-break-before: avoid !important;
+  page-break-inside: avoid !important;
+  margin-top: 15px !important;
+  padding-top: 5px !important;
+}
+
+/*  Eliminar espacio de imágenes ocultas dentro de las tarjetas de proyectos  */
+body.modo-impresion #proyectos img {
+  display: none !important;
+  visibility: hidden !important;
+  height: 0 !important;
+  width: 0 !important;
+  margin: 0 !important;
+  padding: 0 !important;
+}
+
+/*  Ajustar texto de proyectos para ocupar todo el ancho  */
+body.modo-impresion #proyectos .proyecto {
+  padding: 6px 0 !important;
+  margin: 0 0 10px 0 !important;
+  width: 100% !important;
+  background: transparent !important;
+  border: none !important;
+}
+
+/*  Quitar separación artificial del bloque imagen (aspect ratio container)  */
+body.modo-impresion #proyectos .aspect-\[16\/9\] {
+  display: none !important;
+  height: 0 !important;
+  margin: 0 !important;
+  padding: 0 !important;
+}
+
+/*  Compactar textos dentro de proyectos  */
+body.modo-impresion #proyectos .p-5 {
+  padding: 0 !important;
+  margin: 0 !important;
+}
+/*  Ocultar completamente la sección de contacto en modo impresión  */
+body.modo-impresion #contacto {
+  display: none !important;
+  visibility: hidden !important;
+  height: 0 !important;
+  width: 0 !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  overflow: hidden !important;
+}
+/*  Ajuste del espacio entre encabezadoPDF y descripción del perfil  */
+body.modo-impresion #perfil {
+  margin-top: -15px !important;   /* sube ligeramente la descripción */
+  padding-top: 0 !important;      /* elimina el espacio interno */
+}
+
+body.modo-impresion #perfil p {
+  margin-top: 0 !important;       /* evita un salto inicial en párrafo */
+}
+/* Eliminar huecos causados por las imágenes ocultas y mantener uniformidad de texto */
+body.modo-impresion #tecnologias-herramientas details {
+  display: block !important;
+  border-top: 1px solid #aaa !important;
+  padding-top: 8px !important;
+  margin-top: 8px !important;
+}
+
+/* Ocultar completamente los contenedores de imágenes de las tecnologías */
+body.modo-impresion #tecnologias-herramientas details summary > div:first-child,
+body.modo-impresion #tecnologias-herramientas img {
+  display: none !important;
+  visibility: hidden !important;
+  height: 0 !important;
+  width: 0 !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  overflow: hidden !important;
+}
+
+/* Alinear y normalizar el bloque de texto (título y descripción) */
+body.modo-impresion #tecnologias-herramientas details summary > div.w-3\/4 {
+  width: 100% !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  display: block !important;
+}
+
+/* Mantener estilo limpio tipo currículum */
+body.modo-impresion #tecnologias-herramientas h3 {
+  font-size: 12.5pt !important;
+  font-weight: 700 !important;
+  margin-bottom: 4px !important;
+}
+
+body.modo-impresion #tecnologias-herramientas p {
+  font-size: 10.5pt !important;
+  margin-bottom: 5px !important;
+  text-align: justify !important;
+  color: #000 !important;
+}
+
+/* Separadores visuales más sobrios entre tarjetas */
+body.modo-impresion #tecnologias-herramientas details + details {
+  border-top: 1px dashed #bbb !important;
+  padding-top: 8px !important;
+  margin-top: 8px !important;
+}

@@ -1,0 +1,457 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CV Andy Villarroel Díaz</title>
+
+  <!-- Tailwind CSS desde CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="bg-neutral-800 text-slate-300 font-sans">
+
+  <div class="container mx-auto px-4 sm:px-8 md:px-12">
+
+    <!-- Header -->
+    <header class="text-center py-16 md:py-20">
+
+      <!-- Logo superior -->
+      <div class="flex justify-center mb-9">
+        <div class="flex items-center gap-6">
+          <img src="imagen/logo_principal_github.png" alt="Logo GitHub"
+            class="h-12 md:h-20 transform hover:scale-110 hover:shadow-lg transition duration-300">
+          
+            <div class="text-center md:text-left">
+            <h2 class="font-bold text-lg md:text-xl">Mi repositorio</h2>
+            <a href="https://github.com/alvidi12" target="_blank"
+              class="bg-gradient-to-r from-yellow-500 to-orange-500 bg-clip-text text-transparent font-semibold hover:underline">
+              Github.com/alvidi12
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Perfil -->
+      <header id="perfil" class="flex flex-col md:flex-row-reverse items-center md:items-start justify-center md:justify-between py-16 md:py-20 text-center md:text-center gap-4">
+        <img src="imagen/avatar.png" alt="Avatar"
+          class="w-40 h-40 md:w-48 md:h-48 rounded-full border-4 border-blue-500 shadow-lg mb-6 md:mb-0 md:ml-auto md:self-center transform hover:scale-110 hover:shadow-lg transition duration-300">
+
+        <div class="flex-1">
+          <h1 class="text-3xl sm:text-4xl md:text-4xl font-bold my-2">
+            <span class="bg-gradient-to-r from-purple-500 to-blue-500 bg-clip-text text-transparent">Mi Perfil profesional</span>
+          </h1>
+          <p class="text-md md:text-lg text-slate-400 ">
+            Soy un Profesional en Automatización Industrial y Analista Programador con sólida experiencia en el diseño e integración de sistemas para la Industria 4.0. Cuento con trayectoria en la convergencia OI/IT, abarcando desde diseños de planos y programación de PLC / SCADA hasta el desarrollo de software FullStack con React, Node.js y Python.
+          </p>
+        </div>
+      </header>
+
+      <!-- Presentación -->
+      <p class="text-md text-justify md:text-lg max-w-3xl mx-auto text-slate-400 ">
+        Mi enfoque integra la ingeniería eléctrica y electrónica con soluciones IOT, utilizando protocolos industriales y base de datos SQL para la adquisición y análisis de datos en tiempo real Soy un profesional proactivo y creativo, orientado a la mejora continua y aplicar metodologías ágiles para implementar sistemas de monitoreo robustos, garantizando eficiencia operativa y mantenimiento preventivo.
+      </p>
+
+    </header>
+
+    <!--  Tecnologías y herramientas  -->
+    <section id="tecnologias-herramientas" class="py-12">
+
+  <!-- Tecnología software -->
+  <h2 class="text-2xl md:text-3xl font-semibold text-white text-center mb-6">Tecnologías en Desarrollo de Software</h2>
+  <div class="max-w-3xl mx-auto space-y-4 mb-20">
+
+    <details class="group bg-slate-800 rounded-xl shadow-md overflow-hidden border border-slate-700">
+      <summary class="relative flex items-center w-full p-4 cursor-pointer hover:bg-slate-700 transition-colors">
+        <div class="w-1/4">
+          <img src="imagen/logo_kotlin.png" alt="kotlin logo" class="w-full h-20 object-contain rounded-lg">
+        </div>
+        <div class="w-3/4 text-left pl-4">
+          <h3 class="text-lg font-semibold text-white">Kotlin</h3>
+          <strong>Framework</strong> Jetpack Compose
+          <img src="imagen/jetpack_compose_logo.png" alt="jetpack compose logo" class="inline-block w-5 h-5 ml-1 relative -top-0.5 opacity-80">
+          <p class="text-slate-400 text-md">
+            Capaz de construir aplicaciones prácticas con conceptos de arquitectura para un software móvil, desarrollando una app funcional.
+          </p>
+        </div>
+        <svg xmlns="http://www.w3.org/2000/svg"
+          class="w-6 h-6 text-slate-400 absolute bottom-2 right-3 transition-transform duration-300 transform group-open:rotate-180"
+          fill="none" viewBox="0 0 24 24" stroke="currentColor">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7" />
+        </svg>
+      </summary>
+
+      <div class="accordion-content px-4 pb-4 bg-slate-900">
+        <p class="pt-2 text-slate-300 text-sm">
+          <strong>Desarrollo básico/intermedio</strong> con Android Studio y Kotlin. Creación de una aplicación móvil aplicando patrón MVVM e integración de dependencias mediante Gradle.
+        </p>
+        <hr class="border-t border-slate-600 my-4 opacity-40">
+        <p class="pt-2 text-slate-300 text-sm">
+          <strong>Implementación de MVVM</strong> para mantener una arquitectura clara y escalable.
+        </p>
+        <hr class="border-t border-slate-600 my-4 opacity-40">
+        <p class="pt-2 text-slate-300 text-sm">
+          <strong>Diseño de la interfaz y la experiencia de usuario</strong> priorizando una navegación intuitiva y una estética limpia.
+        </p>
+      </div>
+    </details>
+
+    <details class="group bg-slate-800 rounded-xl shadow-md overflow-hidden border border-slate-700">
+      <summary class="relative flex items-center w-full p-4 cursor-pointer hover:bg-slate-700 transition-colors">
+        <div class="w-1/4">
+          <img src="imagen/logo_java.png" alt="java logo" class="w-full h-20 object-contain rounded-lg">
+        </div>
+        <div class="w-3/4 text-left pl-4">
+          <h3 class="text-lg font-semibold text-white">Java</h3>
+          <strong>Framework</strong> Spring Boot
+          <img src="imagen/logo_Spring_Boot.png" alt="spring boot logo" class="inline-block w-5 h-5 ml-1 relative -top-0.5 opacity-80">
+          <p class="text-slate-400 text-md">
+            Manejo de lógica CRUD y pruebas con Postman y Swagger UI.
+          </p>
+        </div>
+        <svg xmlns="http://www.w3.org/2000/svg"
+          class="w-6 h-6 text-slate-400 absolute bottom-2 right-3 transition-transform duration-300 transform group-open:rotate-180"
+          fill="none" viewBox="0 0 24 24" stroke="currentColor">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7" />
+        </svg>
+      </summary>
+
+      <div class="accordion-content px-4 pb-4 bg-slate-900">
+        <p class="pt-2 text-slate-300 text-sm">
+          <strong>Desarrollo de una aplicación con SQLite</strong> interactiva pra guardar información en una biblioteca con modelo CRUD, con conexión a una base de datos.
+        </p>
+      </div>
+    </details>
+
+    <details class="group bg-slate-800 rounded-xl shadow-md overflow-hidden border border-slate-700">
+      <summary class="relative flex items-center w-full p-4 cursor-pointer hover:bg-slate-700 transition-colors">
+        <div class="w-1/4">
+          <img src="imagen/logo_java_js.png" alt="java js logo" class="w-full h-20 object-contain rounded-lg">
+        </div>
+        <div class="w-3/4 text-left pl-4">
+          <h3 class="text-lg font-semibold text-white">Java Script</h3>
+          <strong>Frameworks</strong> React.js / Electron
+          <img src="imagen/react_logo.png" alt="react logo" class="inline-block w-5 h-5 ml-1 relative -top-0.5 opacity-80">
+          <img src="imagen/electron_logo.png" alt="electron logo" class="inline-block w-5 h-5 ml-1 relative -top-0.5 opacity-80">
+          <p class="text-slate-400 text-md">
+            Integración de React.js para interfaces web interactivas y modulares, y Electron para el desarrollo de aplicaciones de escritorio.
+          </p>
+        </div>
+        <svg xmlns="http://www.w3.org/2000/svg"
+          class="w-6 h-6 text-slate-400 absolute bottom-2 right-3 transition-transform duration-300 transform group-open:rotate-180"
+          fill="none" viewBox="0 0 24 24" stroke="currentColor">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7" />
+        </svg>
+      </summary>
+
+      <div class="accordion-content px-4 pb-4 bg-slate-900">
+        <p class="pt-2 text-slate-300 text-sm">
+          <strong>Implementación de MongoDB</strong> para crear un sitio web dinámico e intuitiva con lógica CRUD.
+        </p>
+        <hr class="border-t border-slate-600 my-4 opacity-40">
+        <p class="pt-2 text-slate-300 text-sm">
+          <strong>Creación de una aplicación de escritorio con Electron</strong>, generada de forma local simulando un juego de roles para el usuario.
+        </p>
+      </div>
+    </details>
+
+
+  </div>
+
+  <!-- Tecnología para Automatización -->
+  <h2 class="text-2xl md:text-3xl font-semibold text-white text-center mb-6 mt-20">Tecnologías para Automatización y Control Industrial</h2>
+  <div class="max-w-3xl mx-auto space-y-4 mb-20">
+    
+    <details class="group bg-slate-800 rounded-xl shadow-md overflow-hidden border border-slate-700">
+      <summary class="relative flex items-center w-full p-4 cursor-pointer hover:bg-slate-700 transition-colors">
+        <div class="w-1/4">
+          <img src="imagen/logo_siemens_tiaportal.png" alt="tia portal logo" class="w-full h-20 object-contain rounded-lg">
+        </div>
+        <div class="w-3/4 text-left pl-4">
+          <h3 class="text-lg font-semibold text-white">PLC Siemens - SIMATIC S7-1200</h3>
+          <strong>Software</strong> TIA Portal
+          <p class="text-slate-400 text-md">
+            Programación básica de PLC Siemens en lenguajes Ladder y FBD, aplicado al control de dispositivos de medición.
+          </p>
+        </div>
+        <svg xmlns="http://www.w3.org/2000/svg"
+          class="w-6 h-6 text-slate-400 absolute bottom-2 right-3 transition-transform duration-300 transform group-open:rotate-180"
+          fill="none" viewBox="0 0 24 24" stroke="currentColor">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7" />
+        </svg>
+      </summary>
+
+      <div class="accordion-content px-4 pb-4 bg-slate-900">
+        <p class="pt-2 text-slate-300 text-sm">
+          <strong>Uso de lenguaje Ladder (KOP) y FBD (Bloques de funciones)</strong> para programar, configurar y simular PLCs Siemens.
+        </p>
+        <hr class="border-t border-slate-600 my-4 opacity-40">
+        <p class="pt-2 text-slate-300 text-sm">
+          <strong>Uso de protocolos de comunicación</strong> con Modbus TCP y Profinet para comunicación entre PLC 
+        </p>
+        <hr class="border-t border-slate-600 my-4 opacity-40">
+        <p class="pt-2 text-slate-300 text-sm">
+          <strong>Comunicación de interfaz con HMI</strong> para visualizar parámetros en pantalla del sistema.
+        </p>
+      </div>
+    </details>
+
+    <details class="group bg-slate-800 rounded-xl shadow-md overflow-hidden border border-slate-700">
+      <summary class="relative flex items-center w-full p-4 cursor-pointer hover:bg-slate-700 transition-colors">
+        <div class="w-1/4">
+          <img src="imagen/logo_delta.png" alt="delta logo" class="w-full h-20 object-contain rounded-lg">
+        </div>
+        <div class="w-3/4 text-left pl-4">
+          <h3 class="text-lg font-semibold text-white">PLC Delta</h3>
+          <strong>Software</strong> WPLSoft
+          <p class="text-slate-400 text-md">
+            Manejo básico con prácticas y simulación, configuración de entradas/salidas en un ambiente industrial.
+          </p>
+        </div>
+        <svg xmlns="http://www.w3.org/2000/svg"
+          class="w-6 h-6 text-slate-400 absolute bottom-2 right-3 transition-transform duration-300 transform group-open:rotate-180"
+          fill="none" viewBox="0 0 24 24" stroke="currentColor">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7" />
+        </svg>
+      </summary>
+
+      <div class="accordion-content px-4 pb-4 bg-slate-900">
+        <p class="pt-2 text-slate-300 text-sm">
+          <strong>Uso de lenguaje Ladder</strong> para controles básicos de entradas y salidas digitales.
+        </p>
+      </div>
+    </details>
+
+  </div>
+
+  <!-- Tecnología Programación y electrónica -->
+  <h2 class="text-2xl md:text-3xl font-semibold text-white text-center mb-6 mt-20">Tecnologías para Programación y Electrónica</h2>
+  <div class="max-w-3xl mx-auto space-y-4 mb-20">
+    
+    <details class="group bg-slate-800 rounded-xl shadow-md overflow-hidden border border-slate-700">
+      <summary class="relative flex items-center w-full p-4 cursor-pointer hover:bg-slate-700 transition-colors">
+        <div class="w-1/4">
+          <img src="imagen/logo_c++.png" alt="c++ logo" class="w-full h-20 object-contain rounded-lg">
+        </div>
+        <div class="w-3/4 text-left pl-4">
+          <h3 class="text-lg font-semibold text-white">C++</h3>
+          <strong>Entorno</strong> PlatformIO
+          <img src="imagen/logo_arduino.png" alt="arduino logo" class="inline-block w-5 h-5 ml-1 relative -top-0.5 opacity-80">
+          <p class="text-slate-400 text-md">
+            Programación aplicada a Arduino, combinando este desarrollo de código con armado de circuitos y prototipos electrónicos para control y manipulación de componentes.
+          </p>
+        </div>
+        <svg xmlns="http://www.w3.org/2000/svg"
+          class="w-6 h-6 text-slate-400 absolute bottom-2 right-3 transition-transform duration-300 transform group-open:rotate-180"
+          fill="none" viewBox="0 0 24 24" stroke="currentColor">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7" />
+        </svg>
+      </summary>
+
+      <div class="accordion-content px-4 pb-4 bg-slate-900">
+        <p class="pt-2 text-slate-300 text-sm">
+          <strong>Programación de placas de desarrollo</strong> en Arduino y Xbee, integrando software y hardware para el control de actuadores como sensores, servomotores y antenas.
+        </p>
+      </div>
+    </details>
+
+    <details class="group bg-slate-800 rounded-xl shadow-md overflow-hidden border border-slate-700">
+      <summary class="relative flex items-center w-full p-4 cursor-pointer hover:bg-slate-700 transition-colors">
+        <div class="w-1/4">
+          <img src="imagen/logo_python.png" alt="python logo" class="w-full h-20 object-contain rounded-lg">
+        </div>
+        <div class="w-3/4 text-left pl-4">
+          <h3 class="text-lg font-semibold text-white">Python</h3>
+          <strong>Entorno</strong> Raspberry Pi
+          <img src="imagen/logo_raspberry-pi.png" alt="raspberry logo" class="inline-block w-5 h-5 ml-1 relative -top-0.5 opacity-80">
+          <p class="text-slate-400 text-md">
+            Experiencia en manipulación y configuración de Raspberry Pi en Linux, aplicando programación en Python para control de pines GPIO, sensores y comunicación con módulos externos.
+          </p>
+        </div>
+        <svg xmlns="http://www.w3.org/2000/svg"
+          class="w-6 h-6 text-slate-400 absolute bottom-2 right-3 transition-transform duration-300 transform group-open:rotate-180"
+          fill="none" viewBox="0 0 24 24" stroke="currentColor">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7" />
+        </svg>
+      </summary>
+    </details>
+
+    <details class="group bg-slate-800 rounded-xl shadow-md overflow-hidden border border-slate-700">
+      <summary class="relative flex items-center w-full p-4 cursor-pointer hover:bg-slate-700 transition-colors">
+        <div class="w-1/4">
+          <img src="imagen/logo_c.png" alt="c logo" class="w-full h-20 object-contain rounded-lg">
+        </div>
+        <div class="w-3/4 text-left pl-4">
+          <h3 class="text-lg font-semibold text-white">C</h3>
+          <strong>IDE</strong> PICkit 3 / Atmel
+          <img src="imagen/logo_Microchip.png" alt="Microchip logo" class="inline-block align-middle ml-1 relative -top-0.5 opacity-80 max-h-5">
+          <p class="text-slate-400 text-md">
+            Programación de microcontroladores PIC, con armado en cirtcuitos electrónicos para funcionalidades de controles básicas.
+          </p>
+        </div>
+        <svg xmlns="http://www.w3.org/2000/svg"
+          class="w-6 h-6 text-slate-400 absolute bottom-2 right-3 transition-transform duration-300 transform group-open:rotate-180"
+          fill="none" viewBox="0 0 24 24" stroke="currentColor">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7" />
+        </svg>
+      </summary>
+    </details>
+
+  </div>
+
+</section>
+
+    <!--  Proyectos  -->
+    <section id="proyectos" class="mt-0 mb-20 py-12">
+            <h2 class="text-2xl md:text-3xl font-semibold text-white text-center mb-10">
+                Proyectos
+            </h2>
+            <div class="grid grid-cols-1 sm:grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 max-w-6xl mx-auto">
+                
+              <!-- Proyecto 1 -->
+                <div class="proyecto bg-gradient-to-tr from-slate-800 to-slate-700 rounded-xl shadow-lg overflow-hidden">
+                  <div class="aspect-[16/9]">
+                    <img src="imagen/logo_iot.png" alt="logo Proyecto 1" class="w-full h-full object-cover">
+                  </div>
+                  <div class="p-5 text-center">
+                    <h3 class="text-white font-bold text-lg pb-2">sistema electrónico remoto</h3>
+                    <p class="text-slate-400 text-sm mb-3 text-justify">Proyecto enfocado en el control de servomotores de 5 V mediante un mando inalámbrico de Xbox. El sistema simula un vehículo prototipo, permitiendo gestionar distintos modos de marcha y el movimiento de brazos robóticos. Las funciones y velocidades se ajustan según la configuración programada para cada botón del mando.</p>
+                    <div class="flex justify-center gap-5 mt-4">
+                        <a href="..." class="bg-purple-600 hover:bg-purple-900 transition text-white py-2 px-4 rounded text-sm">
+                          No Disponible
+                        </a>
+                    </div>
+                  </div>
+                </div>
+                 
+                <!-- Proyecto 2 -->
+                <div class="proyecto bg-gradient-to-tr from-slate-800 to-slate-700 rounded-xl shadow-lg overflow-hidden">
+                  <div class="aspect-[16/9]">
+                    <img src="imagen/logo_Tailwind.png" alt="logo Proyecto 2" class="w-full h-full object-cover">
+                  </div>
+                  <div class="p-5 text-center">
+                    <h3 class="text-white font-bold text-lg pb-2">cámara portatil para inspección</h3>
+                    <p class="text-slate-400 text-sm mb-3 text-justify">Se trata de un sistema compacto en donde la persona puede trasladar el dispositivo en una maleta, visualizar y grabar en tiempo real lo captado por la cámara. El usuario puede observar tanto en la pantalla de la maleta como en el celular descargando una aplicacion y enlazar el dispositivo, entregando una resolución full hd y una autonomía de 4 horas.</p>
+                    <div class="flex justify-center gap-5 mt-4">                     
+                        <a href="..." class="bg-purple-600 hover:bg-purple-900 transition text-white py-2 px-4 rounded text-sm">
+                          No Disponible
+                        </a>
+                    </div>
+                  </div>
+                </div>
+
+                <!-- Proyecto 3 -->
+                <div class="proyecto bg-gradient-to-tr from-slate-800 to-slate-700 rounded-xl shadow-lg overflow-hidden">
+                  <div class="aspect-[16/9]">
+                    <img src="imagen/logo_Tailwind.png" alt="logo Proyecto 2" class="w-full h-full object-cover">
+                  </div>
+                  <div class="p-5 text-center">
+                    <h3 class="text-white font-bold text-lg pb-2">Sitema de monitoreo remoto</h3>
+                    <p class="text-slate-400 text-sm mb-3 text-justify">Un sistema completo que involucra instalaciones de cámaras ip en un circuito cerrado para inspeccion de salmones, desde la parte in-Situ con los tableros de control por cámara, hasta el punto de control en oficina con el software funcionando con internet y con sistema UPS. </p>
+                    <div class="flex justify-center gap-5 mt-4">
+                        <a href="..." class="bg-purple-600 hover:bg-purple-900 transition text-white py-2 px-4 rounded text-sm">
+                          Ir al Repositorio
+                        </a>
+                    </div>
+                  </div>
+                </div>
+
+                <!-- Proyecto 4 -->
+                <div class="proyecto bg-gradient-to-tr from-slate-800 to-slate-700 rounded-xl shadow-lg overflow-hidden">
+                  <div class="aspect-[16/9]">
+                    <img src="imagen/logo_Tailwind.png" alt="logo Proyecto 2" class="w-full h-full object-cover">
+                  </div>
+                  <div class="p-5 text-center">
+                    <h3 class="text-white font-bold text-lg pb-2">Ecommerce</h3>
+                    <p class="text-slate-400 text-sm mb-3 text-justify">Un sitio web desplegado en Vercel, donde simula un sistema de compras online sobre comics. Se trata de una página con su hoja de presentacion, on seccion de blogs y productos, que incluye un carro de compras y posterior un simulador para generar compra y asi un documento .pdf junto al link del o los productos seleccionados.</p>
+                    
+                    <div class="flex justify-center gap-5 mt-4">
+                        <a href="https://comic-shop-one.vercel.app/" class="bg-purple-600 hover:bg-purple-900 transition text-white py-2 px-4 rounded text-sm">
+                          Ir al Sitio
+                        </a>
+                        
+                        <a href="https://github.com/alvidi12/Comic-Shop" class="bg-purple-600 hover:bg-purple-900 transition text-white py-2 px-4 rounded text-sm">
+                          Ir al Repositorio
+                        </a>
+                    </div>
+                    
+                  </div>
+                </div>
+              </div>
+        </section>
+    </section>
+
+    <!-- Barra de botones CV -->
+    <div class="flex flex-col sm:flex-row justify-center items-center gap-4 py-10">
+      <!-- Botón 1: Generar PDF profesional -->
+      <button id="btnGenerarPDF"
+        class="w-64 sm:w-80 text-center bg-purple-600 text-white font-bold py-3 px-6 rounded-md shadow-md hover:bg-purple-700 hover:shadow-lg transition duration-300">
+        Descargar Portafolio PDF
+      </button>
+
+      <!-- Botón 2: Descargar CV básico -->
+      <a href="ANDY LEÓN VILLARROEL DÍAZ.pdf" download 
+      class="w-64 sm:w-80 text-center bg-purple-600 text-white font-bold py-3 px-6 rounded-md shadow-md hover:bg-purple-700 hover:shadow-lg transition duration-300">
+      Descargar CV profesional
+      </a>
+
+    </div>
+
+    <!--  Contacto -->
+    <section id="contacto" class="py-12 md:py-16">
+      <h2 class="text-2xl md:text-3xl font-semibold text-white text-center mb-10">Contacto</h2>
+      <form class="max-w-2xl mx-auto space-y-5 bg-slate-800 p-6 md:p-8 rounded-lg shadow-xl">
+        <input type="text" placeholder="Tu Nombre"
+          class="w-full p-3 bg-slate-700 border border-slate-600 rounded-md text-slate-200">
+        <input type="email" placeholder="Tu Email"
+          class="w-full p-3 bg-slate-700 border border-slate-600 rounded-md text-slate-200">
+        <textarea rows="4" placeholder="Tu Mensaje"
+          class="w-full p-3 bg-slate-700 border border-slate-600 rounded-md text-slate-200"></textarea>
+        <button type="submit"
+          class="w-full bg-purple-600 hover:bg-purple-700 text-white font-bold py-3 px-6 rounded-md">Enviar
+          Mensaje</button>
+      </form>
+    </section>
+
+  <!-- Modal de vista previa -->
+  <div id="modalPDF" class="hidden fixed inset-0 bg-black bg-opacity-60 flex items-center justify-center z-50">
+    <div class="bg-white rounded-lg shadow-lg w-11/12 h-[90vh] flex flex-col">
+      <div class="flex justify-between items-center p-3 border-b bg-gray-100">
+        <h3 class="text-lg font-semibold">Vista previa del PDF</h3>
+        <div class="flex gap-2">
+          <button id="btnDescargar" class="bg-green-600 text-white px-3 py-1 rounded">Descargar</button>
+          <button id="btnImprimir" class="bg-blue-600 text-white px-3 py-1 rounded">Imprimir</button>
+          <button id="btnCerrarModal" class="bg-gray-500 text-white px-3 py-1 rounded">Cerrar</button>
+        </div>
+      </div>
+      <iframe id="vistaPDF" class="flex-1 w-full"></iframe>
+    </div>
+  </div>
+
+    <!--  Footer  -->
+    <footer class="border-t border-slate-700 mt-16 py-10">
+      <div class="container mx-auto px-4 text-center text-slate-400">
+        <div class="flex justify-center items-center gap-6 mb-5">
+          <img src="imagen/logo_Tailwind.png" alt="Logo tailwindcss" class="h-8 opacity-70 hover:opacity-100">
+          <img src="imagen/logo_git.png" alt="Logo git" class="h-11 opacity-70 hover:opacity-100">
+          <img src="imagen/logo_principal_github.png" alt="Logo github" class="h-12 opacity-70 hover:opacity-100">
+          
+        </div>
+        <p class="text-sm">Elaborado con Tailwind CSS y GitHub.</p>
+        <p class="text-xs m-1">&copy; <script>document.write(new Date().getFullYear())</script>
+          <b>Andy Villarroel Díaz.</b></p>
+      </div>
+    </footer>
+
+  </div>
+
+  <!-- Scripts -->
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+  <script src="pdf.js"></script>
+  <script src="script.js"></script>
+
+</body>
+</html>

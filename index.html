@@ -46,7 +46,7 @@
           </h1>
           <p class="text-justify text-md md:text-lg text-slate-400 ">
             Soy un Profesional en Automatización Industrial y Analista Programador con sólida experiencia en el diseño e integración de sistemas para la Industria 4.0. Cuento con trayectoria en la convergencia OI/IT, abarcando desde diseños de planos y programación de PLC / SCADA hasta el desarrollo de software FullStack con React, Node.js y Python.
-            <br>Mi enfoque integra la ingeniería eléctrica y electrónica con soluciones IOT, utilizando protocolos industriales y base de datos SQL para la adquisición y análisis de datos en tiempo real Soy un profesional proactivo y creativo, orientado a la mejora continua y aplicar metodologías ágiles para implementar sistemas de monitoreo robustos, garantizando eficiencia operativa y mantenimiento preventivo.
+            <br><br>Mi enfoque integra la ingeniería eléctrica y electrónica con soluciones IOT, utilizando protocolos industriales y base de datos SQL para la adquisición y análisis de datos en tiempo real Soy un profesional proactivo y creativo, orientado a la mejora continua y aplicar metodologías ágiles para implementar sistemas de monitoreo robustos, garantizando eficiencia operativa y mantenimiento preventivo.
           </p>
         </div>
       </header>
@@ -87,11 +87,11 @@
 
       <div class="accordion-content px-4 pb-4 bg-slate-900">
         <p class="pt-2 text-slate-300 text-sm">
-          <strong>Desarrollo básico/intermedio</strong> con Android Studio y Kotlin. Creación de una aplicación móvil aplicando patrón MVVM e integración de dependencias mediante Gradle.
+          <strong>Desarrollo básico/intermedio</strong> con Android Studio y Kotlin. Creación de una aplicación móvil aplicando modelo MVVM e integración de dependencias mediante Gradle.
         </p>
         <hr class="border-t border-slate-600 my-4 opacity-40">
         <p class="pt-2 text-slate-300 text-sm">
-          <strong>Implementación de MVVM</strong> para mantener una arquitectura clara y escalable.
+          <strong>Implementar modelo MVVM</strong> para mantener una arquitectura clara y escalable.
         </p>
         <hr class="border-t border-slate-600 my-4 opacity-40">
         <p class="pt-2 text-slate-300 text-sm">
@@ -414,16 +414,17 @@
     <!--  Contacto -->
     <section id="contacto" class="py-12 md:py-16">
       <h2 class="text-2xl md:text-3xl font-semibold text-white text-center mb-10">Contacto</h2>
-      <form class="max-w-2xl mx-auto space-y-5 bg-slate-800 p-6 md:p-8 rounded-lg shadow-xl">
-        <input type="text" placeholder="Tu Nombre"
+      <form id="contactForm" class="max-w-2xl mx-auto space-y-5 bg-slate-800 p-6 md:p-8 rounded-lg shadow-xl">
+        <input id="nombre" type="text" placeholder="Tu Nombre"
           class="w-full p-3 bg-slate-700 border border-slate-600 rounded-md text-slate-200">
-        <input type="email" placeholder="Tu Email"
+        <input id="email" type="email" placeholder="Tu Email"
           class="w-full p-3 bg-slate-700 border border-slate-600 rounded-md text-slate-200">
-        <textarea rows="4" placeholder="Tu Mensaje"
+        <textarea id="mensaje" rows="4" placeholder="Tu Mensaje"
           class="w-full p-3 bg-slate-700 border border-slate-600 rounded-md text-slate-200"></textarea>
         <button type="submit"
-          class="w-full bg-purple-600 hover:bg-purple-700 text-white font-bold py-3 px-6 rounded-md">Enviar
-          Mensaje</button>
+          class="w-full bg-purple-600 hover:bg-purple-700 text-white font-bold py-3 px-6 rounded-md">
+          Enviar Mensaje
+        </button>
       </form>
     </section>
 
@@ -527,6 +528,38 @@ const galerias = {
   ]
 };
 </script>
+
+<!-- Correo -->
+<script src="https://cdn.jsdelivr.net/npm/emailjs-com@3/dist/email.min.js"></script>
+<script>
+  (function(){
+    emailjs.init("Ft3r0nUdLePhb0MpD");
+  })();
+</script>
+
+<script>
+document.getElementById("contactForm").addEventListener("submit", function(e) {
+  e.preventDefault();
+
+  const params = {
+    nombre: document.getElementById("nombre").value,
+    email: document.getElementById("email").value,
+    mensaje: document.getElementById("mensaje").value
+  };
+
+  emailjs.send("service_k5lm4en", "template_vl7l0s8", params)
+    .then(function(){
+      alert("Su mensaje ha sido enviado correctamente. ¡Gracias por contactarme!");
+      document.getElementById("contactForm").reset();
+    }, function(error){
+      console.error("ERROR:", error);
+      alert("Ocurrió un error al enviar su mensaje. Intente nuevamente.");
+    });
+
+});
+</script>
+
+
 
 </body>
 </html>
